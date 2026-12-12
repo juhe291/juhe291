@@ -5,7 +5,7 @@
   </picture>
 </a>
 
-我在读大学，平时用 Kotlin 写 Android 应用。　[在线体验 ↗](https://juhe-android-projects.decentlyre129.chatgpt.site/)
+在读大学生，喜欢用 AI 捣鼓一些东西。　[在线体验 ↗](https://juhe-android-projects.decentlyre129.chatgpt.site/)
 
 <p>
   <a href="https://juhe-android-projects.decentlyre129.chatgpt.site/kexu/"><img src="./assets/preview-kexu.jpg" alt="课序 · 下一节课与周课表演示" width="49%"></a>
